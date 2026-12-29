@@ -1,0 +1,13 @@
+# Môi trường ảo (Virtual Environments)
+venv/
+.venv/
+env/
+
+# Bộ nhớ đệm Python & Pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Biến môi trường & cấu hình cá nhân
+.env
+.vscode/

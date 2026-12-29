@@ -60,7 +60,7 @@ def new_user(user_obj: User):
 def delete_user(u_id: int):
     user_list = [u for u in user if u['id'] == u_id]
     if not user_list:
-        raise HTTPException(status_code=404, detail=f"There is no user with ID {u_id}")
+        raise HTTPException(status_code=404, detail=f"There is no user ID with ID {u_id}")
     
     user.remove(user_list[0])
     save_users(user)

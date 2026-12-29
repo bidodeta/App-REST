@@ -100,8 +100,8 @@ jobs:
 
       - name: Build and push Docker image
         run: |
-          docker build -t 6945/restappimage:latest .
-          docker push 6945/restappimage:latest
+          docker build -t ${{ secrets.DOCKERHUB_USERNAME }}/restappimage:latest .
+          docker push ${{ secrets.DOCKERHUB_USERNAME }}/restappimage:latest
 
       # curl để tải Docker Scout CLI từ GitHub và cài đặt nó trên runner
       - name: Install Docker Scout
